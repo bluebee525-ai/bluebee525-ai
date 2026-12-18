@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://veydra.in">
-    <img src="./assets/banner.png" alt="Mahin Shaikh — Veydra" width="100%" />
+    <img src="./assets/banner.svg" alt="Mahin Shaikh — Veydra" width="100%" />
   </a>
 </p>
 
@@ -10,7 +10,7 @@ I'm **Mahin Shaikh**, building **[Veydra](https://veydra.in)** — supply chain 
 
 <p align="center">
   <a href="https://veydra.in">
-    <img src="./assets/highlights.png" alt="Veydra and Ardera" width="100%" />
+    <img src="./assets/highlights.svg" alt="Veydra and Ardera" width="100%" />
   </a>
 </p>
 

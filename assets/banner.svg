@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Mahin Shaikh — Veydra Sample Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b151e"/>
+      <stop offset="52%" stop-color="#0e2c36"/>
+      <stop offset="100%" stop-color="#0a2a24"/>
+    </linearGradient>
+    <radialGradient id="emeraldGlow" cx="78%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#114452" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0b151e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#10b981" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.15"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94a3b8" fill-opacity="0.12"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base & Glow -->
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#dotGrid)"/>
+    <rect width="1200" height="320" fill="url(#emeraldGlow)"/>
+
+    <!-- Abstract Supply Chain / Decision Network Graphic (Right) -->
+    <g stroke="#10b981" stroke-opacity="0.26" stroke-width="1.5" fill="none">
+      <path d="M 730 245 L 835 165 L 940 205 L 1065 110 L 1160 145"/>
+      <path d="M 780 95 L 835 165 L 915 80 L 1065 110"/>
+      <path d="M 835 165 L 885 265 L 1020 245 L 1065 110"/>
+      <path d="M 940 205 L 1020 245 L 1135 235"/>
+      <path d="M 915 80 L 1005 45 L 1140 65 L 1065 110"/>
+    </g>
+    <g fill="#10b981">
+      <circle cx="730" cy="245" r="3.5" fill-opacity="0.45"/>
+      <circle cx="780" cy="95" r="3.5" fill-opacity="0.45"/>
+      <circle cx="835" cy="165" r="5" fill-opacity="0.75"/>
+      <circle cx="915" cy="80" r="4" fill-opacity="0.55"/>
+      <circle cx="940" cy="205" r="4.5" fill-opacity="0.65"/>
+      <circle cx="885" cy="265" r="3" fill-opacity="0.4"/>
+      <circle cx="1020" cy="245" r="4" fill-opacity="0.55"/>
+      <circle cx="1065" cy="110" r="6" fill-opacity="0.85"/>
+      <circle cx="1160" cy="145" r="3.5" fill-opacity="0.45"/>
+      <circle cx="1005" cy="45" r="3" fill-opacity="0.4"/>
+      <circle cx="1140" cy="65" r="3.5" fill-opacity="0.45"/>
+      <circle cx="1135" cy="235" r="3" fill-opacity="0.4"/>
+    </g>
+
+    <!-- Subtle top accent bar -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accentLine)"/>
+
+    <!-- Left Mark Badge (Geometric V + Leaf accent) -->
+    <g transform="translate(64, 96)">
+      <circle cx="64" cy="64" r="58" fill="#ffffff" fill-opacity="0.97" stroke="#10b981" stroke-opacity="0.45" stroke-width="2"/>
+      <!-- Clean Geometric Split-V Monogram centered at (64, 64) -->
+      <path d="M 27 36 L 52 36 L 57 46 L 40 46 L 64 90 L 88 46 L 71 46 L 76 36 L 101 36 L 68 98 L 60 98 Z" fill="#114452"/>
+      <path d="M 46 54 L 64 86 L 82 54 L 73 54 L 64 70 L 55 54 Z" fill="#114452" fill-opacity="0.88"/>
+      <!-- Emerald leaf accent -->
+      <path d="M 44 43 C 49 34, 59 33, 64 36 C 60 44, 51 46, 44 43 Z" fill="#10b981"/>
+    </g>
+
+    <!-- Main Typography -->
+    <g transform="translate(222, 114)">
+      <text x="0" y="0" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" letter-spacing="2.5">SAMPLE PROFILE BANNER · VEYDRA</text>
+      <text x="0" y="46" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">Mahin Shaikh</text>
+      <text x="0" y="80" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Founder &amp; Full-Stack Builder · Supply Chain &amp; Decision Systems</text>
+
+      <!-- Clean pill tags -->
+      <g transform="translate(0, 106)">
+        <rect x="0" y="0" width="124" height="32" rx="16" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-opacity="0.55" stroke-width="1"/>
+        <circle cx="18" cy="16" r="4" fill="#10b981"/>
+        <text x="31" y="21" fill="#ecfdf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="600">veydra.in</text>
+
+        <rect x="136" y="0" width="108" height="32" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+        <text x="190" y="21" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="500">Ardera</text>
+
+        <rect x="256" y="0" width="134" height="32" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1"/>
+        <text x="323" y="21" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="14" font-weight="500">@bluebee525-ai</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>

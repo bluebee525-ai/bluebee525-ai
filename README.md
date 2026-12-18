@@ -12,7 +12,7 @@ I'm **Mahin Shaikh** — a full-stack & systems engineer designing high-performa
 
 <p align="center">
   <a href="https://mahin-dev-one.vercel.app/work">
-    <img src="./assets/projects.svg" alt="Selected Work — KryoControl, Lumenis, Elvar, Apex" width="100%" />
+    <img src="./assets/projects.svg" alt="Selected Work — KryoControl, Lumenis, Elvar, Apex, Ardera" width="100%" />
   </a>
 </p>
 

@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://veydra.in"><img src="https://img.shields.io/badge/Veydra-veydra.in-10B981?style=for-the-badge&logoColor=white" alt="Veydra" /></a>
-  <a href="https://github.com/bluebee525-ai/Zara"><img src="https://img.shields.io/badge/Open_Source-Zara-114452?style=for-the-badge&logo=github&logoColor=white" alt="Zara" /></a>
-  <img src="https://img.shields.io/badge/Focus-Supply_Chain_Tech-0D1117?style=for-the-badge&logoColor=2DD4BF" alt="Supply Chain Tech" />
+  <a href="https://veydra.in"><img src="https://img.shields.io/badge/Veydra-veydra.in-6366F1?style=for-the-badge&logoColor=white" alt="Veydra" /></a>
+  <a href="https://github.com/bluebee525-ai/Zara"><img src="https://img.shields.io/badge/Open_Source-Zara-0E4F8B?style=for-the-badge&logo=github&logoColor=white" alt="Zara" /></a>
+  <img src="https://img.shields.io/badge/Focus-Supply_Chain_Tech-0D1117?style=for-the-badge&logoColor=7DD3FC" alt="Supply Chain Tech" />
 </p>
 
 <br />

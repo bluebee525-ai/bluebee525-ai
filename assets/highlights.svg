@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Featured Systems and Focus">
   <defs>
     <linearGradient id="cardLeft" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d151d"/>
-      <stop offset="100%" stop-color="#0d262b"/>
+      <stop offset="0%" stop-color="#091326"/>
+      <stop offset="100%" stop-color="#111d3c"/>
     </linearGradient>
     <linearGradient id="cardRight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d151d"/>
-      <stop offset="100%" stop-color="#111d29"/>
+      <stop offset="0%" stop-color="#0a1328"/>
+      <stop offset="100%" stop-color="#17193a"/>
     </linearGradient>
     <clipPath id="clipCard">
       <rect x="1" y="1" width="584" height="218" rx="14"/>
@@ -17,21 +17,21 @@
   <g transform="translate(0, 0)">
     <g clip-path="url(#clipCard)">
       <rect x="1" y="1" width="584" height="218" rx="14" fill="url(#cardLeft)"/>
-      <rect x="1" y="1" width="584" height="3" fill="#10b981" fill-opacity="0.75"/>
+      <rect x="1" y="1" width="584" height="3" fill="#38bdf8" fill-opacity="0.8"/>
     </g>
-    <rect x="1" y="1" width="584" height="218" rx="14" fill="none" stroke="#30363d" stroke-width="1.2"/>
-    <circle cx="34" cy="40" r="6" fill="#10b981"/>
-    <text x="52" y="45" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5">FLAGSHIP WORK · VEYDRA</text>
-    <text x="28" y="84" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="24" font-weight="700">Ardera &amp; Decision Systems</text>
-    <text x="28" y="116" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15">End-to-end supplier assessment workflows — connecting</text>
-    <text x="28" y="138" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15">campaigns, evidence collection, review, and reporting.</text>
+    <rect x="1" y="1" width="584" height="218" rx="14" fill="none" stroke="#334155" stroke-width="1.2"/>
+    <circle cx="34" cy="40" r="6" fill="#7dd3fc"/>
+    <text x="52" y="45" fill="#bae6fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5">FLAGSHIP WORK · VEYDRA</text>
+    <text x="28" y="84" fill="#f0f7ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="24" font-weight="700">Ardera &amp; Decision Systems</text>
+    <text x="28" y="116" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15">End-to-end supplier assessment workflows — connecting</text>
+    <text x="28" y="138" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15">campaigns, evidence collection, review, and reporting.</text>
     <g transform="translate(28, 166)">
-      <rect x="0" y="0" width="110" height="28" rx="6" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.4"/>
-      <text x="55" y="18.5" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="12" font-weight="600">veydra.in</text>
+      <rect x="0" y="0" width="110" height="28" rx="6" fill="#38bdf8" fill-opacity="0.16" stroke="#7dd3fc" stroke-opacity="0.45"/>
+      <text x="55" y="18.5" text-anchor="middle" fill="#e0f2fe" font-family="ui-monospace, monospace" font-size="12" font-weight="600">veydra.in</text>
       <rect x="120" y="0" width="134" height="28" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#334155"/>
-      <text x="187" y="18.5" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12">Supplier Audits</text>
+      <text x="187" y="18.5" text-anchor="middle" fill="#dbeafe" font-family="ui-monospace, monospace" font-size="12">Supplier Audits</text>
       <rect x="264" y="0" width="144" height="28" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#334155"/>
-      <text x="336" y="18.5" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12">Risk Telemetry</text>
+      <text x="336" y="18.5" text-anchor="middle" fill="#dbeafe" font-family="ui-monospace, monospace" font-size="12">Risk Telemetry</text>
     </g>
   </g>
 
@@ -39,23 +39,23 @@
   <g transform="translate(614, 0)">
     <g clip-path="url(#clipCard)">
       <rect x="1" y="1" width="584" height="218" rx="14" fill="url(#cardRight)"/>
-      <rect x="1" y="1" width="584" height="3" fill="#2dd4bf" fill-opacity="0.75"/>
+      <rect x="1" y="1" width="584" height="3" fill="#8b7cf8" fill-opacity="0.85"/>
     </g>
-    <rect x="1" y="1" width="584" height="218" rx="14" fill="none" stroke="#30363d" stroke-width="1.2"/>
-    <circle cx="34" cy="40" r="6" fill="#2dd4bf"/>
-    <text x="52" y="45" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5">ENGINEERING · OPEN SOURCE</text>
-    <text x="28" y="84" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="24" font-weight="700">Full-Stack &amp; AI Tooling</text>
-    <text x="28" y="116" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15">Production web apps, backend services, and AI agents</text>
-    <text x="28" y="138" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15">including Zara — a Claude-powered Discord assistant.</text>
+    <rect x="1" y="1" width="584" height="218" rx="14" fill="none" stroke="#334155" stroke-width="1.2"/>
+    <circle cx="34" cy="40" r="6" fill="#a5b4fc"/>
+    <text x="52" y="45" fill="#c7d2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.5">ENGINEERING · OPEN SOURCE</text>
+    <text x="28" y="84" fill="#f0f7ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="24" font-weight="700">Full-Stack &amp; AI Tooling</text>
+    <text x="28" y="116" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15">Production web apps, backend services, and AI agents</text>
+    <text x="28" y="138" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="15">including Zara — a Claude-powered Discord assistant.</text>
     <g transform="translate(28, 166)">
-      <rect x="0" y="0" width="112" height="28" rx="6" fill="#2dd4bf" fill-opacity="0.12" stroke="#2dd4bf" stroke-opacity="0.4"/>
-      <text x="56" y="18.5" text-anchor="middle" fill="#99f6e4" font-family="ui-monospace, monospace" font-size="12" font-weight="600">TypeScript</text>
+      <rect x="0" y="0" width="112" height="28" rx="6" fill="#818cf8" fill-opacity="0.18" stroke="#a5b4fc" stroke-opacity="0.45"/>
+      <text x="56" y="18.5" text-anchor="middle" fill="#e0e7ff" font-family="ui-monospace, monospace" font-size="12" font-weight="600">TypeScript</text>
       <rect x="122" y="0" width="96" height="28" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#334155"/>
-      <text x="170" y="18.5" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12">C# / .NET</text>
+      <text x="170" y="18.5" text-anchor="middle" fill="#dbeafe" font-family="ui-monospace, monospace" font-size="12">C# / .NET</text>
       <rect x="228" y="0" width="78" height="28" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#334155"/>
-      <text x="267" y="18.5" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12">Java</text>
+      <text x="267" y="18.5" text-anchor="middle" fill="#dbeafe" font-family="ui-monospace, monospace" font-size="12">Java</text>
       <rect x="316" y="0" width="88" height="28" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#334155"/>
-      <text x="360" y="18.5" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="12">Python</text>
+      <text x="360" y="18.5" text-anchor="middle" fill="#dbeafe" font-family="ui-monospace, monospace" font-size="12">Python</text>
     </g>
   </g>
 </svg>

@@ -9,7 +9,9 @@
 I'm **Mahin Shaikh**, building **[Veydra](https://veydra.in)** — supply chain technology and decision systems that turn fragmented operational evidence into clear decisions.
 
 <p align="center">
-  <img src="./assets/highlights.png" alt="Ardera and Zara" width="100%" />
+  <a href="https://veydra.in">
+    <img src="./assets/highlights.png" alt="Veydra and Ardera" width="100%" />
+  </a>
 </p>
 
 <br />
@@ -25,5 +27,5 @@ I'm **Mahin Shaikh**, building **[Veydra](https://veydra.in)** — supply chain 
 </p>
 
 <p align="center">
-  <sub><a href="https://veydra.in">veydra.in</a> &nbsp;&middot;&nbsp; <a href="https://github.com/bluebee525-ai/Zara">Zara</a></sub>
+  <sub><a href="https://veydra.in">veydra.in</a></sub>
 </p>
